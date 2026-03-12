@@ -1,0 +1,19 @@
+servidor basico con ESM y rutas de entrada principales basicas y se prueba con thunder client para verificar que si funciona correctamente
+instrucciones para desarrollarlo tuvimos que instalar lo siguiente:
+      - se utiliza ESM DE NODE JS QUE ES CODIGOO MODENO Y LA NO SE VA A OCUPAR EL REQUIRE
+      - iniciar npm init -y           que se nos genera el archivo package.json 
+      - npm install express               instalamos express
+      - buscamos en extensiones y lo nstalamos y se nos pondra el rayito en el lado izquierod de visual estudio code se instalo thunder client para probar la api
+      - npm install mysql2                instalamos mysql2 porque es la version mas actualizada para node js
+
+
+
+-------------------------especificaciones
+en esta prtactica ya vienen routers, controladores, conexion apartada, se usa ESM se metieron los 4 verbos get, post, put y delete y se normalizaron las rutasd con los prefijos api haciendo referencia a que se esta comunicando con la api y v1 que es la version de nuestyra api
+
+en esta parte se utilizan las variables de ntorno para seguridad
+
+
+      notas: 
+      1. en el archivo db.sql pongo la creacion de la db por medio de CODIGOO donde se crea la tabla y los campos
+      2. en el archivo miconexion.js esta la conexion a la db

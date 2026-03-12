@@ -1,0 +1,15 @@
+- primero nos colocamos en la raiz del proyecto por terminal, hacemos un dir para verificar nuestra ubicacion y que contiene todos los archivos d enuestro propyecto
+-cramos un archivo de nombre .gitignore que es donde le vamos a decir a git cuales son los archivos que debe omitir y no debe subir a github o al repositorio, creamos el archivo y dentro colocamos el nombre de los archivos que no queremos que se suban a github, procedemos a guardar y cerrar
+- instalar git en nuestro sistema
+- configurar correo y usuario de git para poder utilizar y hacer commits en el bash de git()consola de comandos git
+    git config --global user.name "j-miusergit"                 configuramos usuario de git el que quieramos
+    git config user.name                                        confirmamos que se haya configurado con el comando 
+    git config --global user.email "ppruebas2026@gmail.com"        configuramos correo por defecto
+    git config user.email                                       confirmamos que se condifugro el correo global
+
+- git init              una vez instalado git en nuestro sistema procedemos a inicializar git en donde estamos ubicados y nos
+                        crea la carpeta oculta .git y en visual podemos ver que todos los archivos tienen la U
+- git add .             pasamos todos los archivos al area de preparacion de git y podemos ver que todoas los archivos ya tienen la A 
+- git commit -m "primer commit"             hacemos un commit con todo lo que pasamos al area de preparacion 
+- despues vamos a la pagina de github para iniciar sesion y crear un repositorio publico que crea un espacio donde vamos asubir
+  nuestrro commit creamos y le ponemos el nombre que sea pero copiamos la url que dice origin
