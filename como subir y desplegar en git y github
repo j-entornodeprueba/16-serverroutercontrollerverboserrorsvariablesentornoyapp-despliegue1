@@ -13,3 +13,4 @@
 - git commit -m "primer commit"             hacemos un commit con todo lo que pasamos al area de preparacion 
 - despues vamos a la pagina de github para iniciar sesion y crear un repositorio publico que crea un espacio donde vamos asubir
   nuestrro commit creamos y le ponemos el nombre que sea pero copiamos la url que dice origin
+  - git push origin master                  subo mi commit creado con todos los archivos al repositorio(espacio) que se creo en github y le digo que sera mi rama principal y al refrescar la paginas del repositorio en github entonces ya se  mestran nuestros archivos
